@@ -1,0 +1,48 @@
+{
+  "name": "customer",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack --port 3002",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "lint:fix": "next lint --fix",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf .next && rm -rf .turbo && rm -rf node_modules && rm -rf dist",
+    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
+    "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^5.2.1",
+    "@lapsi/ecommerce-domain": "workspace:*",
+    "@lapsi/shared": "workspace:*",
+    "@lapsi/ui": "workspace:*",
+    "@radix-ui/react-dialog": "^1.1.15",
+    "@radix-ui/react-radio-group": "^1.3.8",
+    "@tanstack/react-query": "^5.62.7",
+    "@vercel/analytics": "^1.5.0",
+    "embla-carousel-autoplay": "^8.6.0",
+    "lucide-react": "^0.475.0",
+    "next": "15.5.7",
+    "next-intl": "^4.3.9",
+    "next-themes": "^0.4.6",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-hook-form": "^7.62.0",
+    "react-number-format": "^5.4.4",
+    "react-zoom-pan-pinch": "^3.7.0",
+    "sonner": "^2.0.7",
+    "zod": "^4.1.1",
+    "zustand": "^5.0.2"
+  },
+  "devDependencies": {
+    "@lapsi/eslint-config": "workspace:^",
+    "@lapsi/typescript-config": "workspace:*",
+    "@types/node": "^20.19.9",
+    "@types/react": "^19.1.9",
+    "@types/react-dom": "^19.1.7",
+    "typescript": "^5.9.2"
+  }
+}

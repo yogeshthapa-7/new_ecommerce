@@ -1,0 +1,72 @@
+{
+  "folders": [
+    {
+      "name": "🏠 Root",
+      "path": "."
+    },
+    {
+      "name": "📦 UI Package",
+      "path": "./packages/ui"
+    },
+    {
+      "name": "📦 Shared Package", 
+      "path": "./packages/shared"
+    },
+    {
+      "name": "📦 eCommerce Domain",
+      "path": "./packages/ecommerce-domain"
+    },
+    {
+      "name": "🏢 Backoffice App",
+      "path": "./apps/backoffice"
+    },
+    {
+      "name": "🛒 Customer App",
+      "path": "./apps/customer"
+    }
+  ],
+  "settings": {
+    "typescript.preferences.includePackageJsonAutoImports": "on",
+    "typescript.suggest.autoImports": true,
+    "typescript.suggest.includeCompletionsForModuleExports": true,
+    "typescript.suggest.includeAutomaticOptionalChainCompletions": true,
+    "typescript.workspaceSymbols.scope": "allOpenProjects",
+    "typescript.preferences.useLabelDetailsInCompletionEntries": true,
+    "typescript.updateImportsOnFileMove.enabled": "always",
+    "typescript.suggestionActions.enabled": true,
+    "typescript.preferences.includePackageJsonAutoImports": "auto",
+    "search.exclude": {
+      "**/node_modules": true,
+      "**/dist": true,
+      "**/.next": true,
+      "**/coverage": true,
+      "**/.turbo": true,
+      "**/pnpm-lock.yaml": true
+    },
+    "files.watcherExclude": {
+      "**/node_modules/**": true,
+      "**/.git/objects/**": true,
+      "**/.git/subtree-cache/**": true,
+      "**/dist/**": true,
+      "**/.next/**": true,
+      "**/.turbo/**": true
+    },
+    "explorer.fileNesting.enabled": true,
+    "explorer.fileNesting.patterns": {
+      "package.json": "pnpm-lock.yaml,turbo.json,pnpm-workspace.yaml,.gitignore,.eslintrc*",
+      "tsconfig.json": "tsconfig.*.json",
+      "next.config.*": "next-env.d.ts",
+      "tailwind.config.*": "postcss.config.*"
+    }
+  },
+  "extensions": {
+    "recommendations": [
+      "ms-vscode.vscode-typescript-next",
+      "bradlc.vscode-tailwindcss",
+      "esbenp.prettier-vscode",
+      "dbaeumer.vscode-eslint",
+      "formulahendry.auto-rename-tag",
+      "ms-vscode.vscode-json"
+    ]
+  }
+}

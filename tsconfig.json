@@ -1,0 +1,35 @@
+{
+  "extends": "@lapsi/typescript-config/base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@lapsi/ui/*": ["./packages/ui/src/*"],
+      "@lapsi/shared/*": ["./packages/shared/*"],
+      "@lapsi/ecommerce-domain/*": ["./packages/ecommerce-domain/*"]
+    }
+  },
+  "references": [
+    { "path": "./packages/ui" },
+    { "path": "./packages/shared" },
+    { "path": "./packages/ecommerce-domain" },
+    { "path": "./apps/backoffice" },
+    { "path": "./apps/portal" },
+    { "path": "./apps/portal-admin" },
+    { "path": "./apps/customer" }
+  ],
+  "files": [],
+  "include": [
+    "packages/*/src/**/*",
+    "packages/*/**/*",
+    "apps/*/src/**/*",
+    "apps/*/**/*"
+  ],
+  "exclude": [
+    "node_modules",
+    "**/node_modules",
+    "**/dist",
+    "**/.next",
+    "**/.turbo"
+  ],
+  "rootDir": "."
+}

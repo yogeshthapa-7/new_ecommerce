@@ -1,0 +1,12 @@
+{
+  "extends": "@lapsi/typescript-config/nextjs.json",
+  "compilerOptions": {
+    "composite": true,
+    "paths": {
+      "@lapsi/ui/*": ["./src/*"]
+    }
+  },
+  "include": ["."],
+  "exclude": ["node_modules", "dist"],
+  "references": [{ "path": "../shared" }]
+}

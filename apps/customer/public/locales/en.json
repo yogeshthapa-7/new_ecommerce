@@ -1,0 +1,270 @@
+{
+  "navigation": {
+    "home": "Home",
+    "categories": "Categories",
+    "deals": "Deals",
+    "contact": "Contact",
+    "search": "Search products...",
+    "searchMobile": "What are you searching for?",
+    "products": "Products",
+    "account": "My Account",
+    "cart": "Cart",
+    "wishlist": "Wishlist",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "userlogin": "User Login"
+  },
+  "homepage": {
+    "hero": {
+      "title": "Discover Amazing Products",
+      "subtitle": "Shop from thousands of verified vendors across Nepal",
+      "cta": "Shop Now"
+    },
+    "featured": {
+      "title": "Featured Products",
+      "subtitle": "Handpicked products just for you",
+      "viewAll": "View All Products",
+      "viewAllDescription": "Explore our complete collection"
+    },
+    "categories": {
+      "title": "Shop by Category",
+      "subtitle": "Explore our wide range of products"
+    },
+    "new": {
+      "title": "New Products",
+      "subtitle": "Fresh arrivals curated just for you",
+      "viewAll": "View All Products",
+      "viewAllDescription": "Explore our complete collection"
+    },
+    "popularSearches": {
+      "badge": "Trending Now",
+      "title": "Popular Searches",
+      "subtitle": "Explore what others are searching for"
+    }
+  },
+  "product": {
+    "addToCart": "Add to Cart",
+    "buyNow": "Buy Now",
+    "outOfStock": "Out of Stock",
+    "inStock": "In Stock",
+    "freeShipping": "Free Shipping",
+    "reviews": "reviews",
+    "rating": "Rating",
+    "price": "Price",
+    "description": "Description",
+    "specifications": "Specifications",
+    "new": "New",
+    "addedToCart": "Added to cart successfully!",
+    "suggestedProducts": "Suggested for you"
+  },
+  "cart": {
+    "meta": {
+      "title": "Shopping Cart - Kalankash",
+      "description": "Review and manage items in your shopping cart before checkout"
+    },
+    "title": "Shopping Cart",
+    "empty": "Your cart is empty",
+    "continueShopping": "Continue Shopping",
+    "checkout": "Proceed to Checkout",
+    "quantity": "Quantity",
+    "total": "Total",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "tax": "Tax"
+  },
+  "products": {
+    "meta": {
+      "title": "Products - Kalankash",
+      "description": "Browse our extensive collection of products from verified vendors across Nepal"
+    },
+    "category": {
+      "meta": {
+        "title": "{category} Products - Kalankash",
+        "description": "Shop {category} products from verified vendors"
+      }
+    },
+    "detail": {
+      "meta": {
+        "title": "Product Details - Kalankash",
+        "description": "View detailed product information"
+      }
+    },
+    "catalog": {
+      "title": "All Products",
+      "subtitle": "Discover amazing products from our vendors",
+      "noProducts": "No products found",
+      "tryDifferentFilters": "Try adjusting your filters or search terms"
+    },
+    "filters": {
+      "title": "Filters",
+      "price": "Price Range",
+      "category": "Category",
+      "brand": "Brand",
+      "rating": "Rating",
+      "inStock": "In Stock Only",
+      "freeShipping": "Free Shipping",
+      "clear": "Clear Filters",
+      "apply": "Apply Filters"
+    },
+    "sort": {
+      "title": "Sort by",
+      "featured": "Featured",
+      "newest": "Newest",
+      "priceAsc": "Price: Low to High",
+      "priceDesc": "Price: High to Low",
+      "rating": "Customer Rating",
+      "popularity": "Most Popular"
+    },
+    "view": {
+      "grid": "Grid View",
+      "list": "List View"
+    }
+  },
+  "checkout": {
+    "meta": {
+      "title": "Checkout - Kalankash",
+      "description": "Complete your purchase securely with multiple payment options"
+    },
+    "title": "Checkout",
+    "subtitle": "Complete your order securely",
+    "orderSummary": "Order Summary",
+    "placeOrder": "Place Order",
+    "steps": {
+      "delivery": "Delivery",
+      "deliveryDesc": "Address & shipping",
+      "payment": "Payment",
+      "paymentDesc": "Payment method",
+      "review": "Review",
+      "reviewDesc": "Confirm order"
+    },
+    "delivery": {
+      "title": "Delivery Information",
+      "contact": "Contact Information",
+      "fullName": "Full Name",
+      "email": "Email",
+      "phone": "Phone Number",
+      "address": "Delivery Address",
+      "streetAddress": "Street Address",
+      "city": "City",
+      "province": "Province",
+      "postalCode": "Postal Code",
+      "deliveryOptions": "Delivery Options",
+      "standardDelivery": "Standard Delivery",
+      "standardDeliveryDesc": "5-7 business days",
+      "expressDelivery": "Express Delivery",
+      "expressDeliveryDesc": "2-3 business days",
+      "specialInstructions": "Special Instructions",
+      "saveAddress": "Save this address for future orders",
+      "continue": "Continue to Payment",
+      "processing": "Processing..."
+    },
+    "payment": {
+      "title": "Payment Method",
+      "selectMethod": "Select Payment Method",
+      "popular": "Popular",
+      "esewaId": "eSewa ID or Mobile Number",
+      "khaltiNumber": "Khalti Mobile Number",
+      "codNote": "You will pay when your order is delivered. Please have the exact amount ready.",
+      "codConfirm": "I confirm that I will pay cash on delivery",
+      "securePayment": "Your payment information is secure and encrypted",
+      "securityTitle": "Secure Payment",
+      "securityMessage": "Your payment information is protected with bank-level security.",
+      "total": "Total Amount",
+      "continue": "Continue to Review",
+      "processing": "Processing..."
+    },
+    "review": {
+      "title": "Review Order",
+      "items": "Order Items"
+    }
+  },
+  "order": {
+    "success": {
+      "meta": {
+        "title": "Order Confirmed - Kalankash",
+        "description": "Your order has been confirmed and is being processed"
+      },
+      "title": "Order Confirmed!",
+      "message": "Thank you for your purchase. Your order has been received and is being processed."
+    },
+    "details": {
+      "title": "Order Details",
+      "orderNumber": "Order Number",
+      "orderDate": "Order Date",
+      "estimatedDelivery": "Estimated Delivery"
+    },
+    "status": {
+      "confirmed": "Confirmed",
+      "processing": "Processing",
+      "shipped": "Shipped",
+      "delivered": "Delivered"
+    },
+    "nextSteps": {
+      "title": "What happens next?",
+      "confirmation": "Order Confirmation",
+      "confirmationDesc": "You'll receive an email confirmation with your order details.",
+      "processing": "Order Processing",
+      "processingDesc": "Our vendor will prepare your items for shipment.",
+      "delivery": "Delivery",
+      "deliveryDesc": "Your order will be delivered to your specified address."
+    },
+    "support": {
+      "title": "Need Help?",
+      "email": "Email Support",
+      "phone": "Phone Support",
+      "track": "Track Order",
+      "trackDesc": "Track your order"
+    },
+    "actions": {
+      "continueShopping": "Continue Shopping",
+      "trackOrder": "Track Order",
+      "home": "Go Home"
+    },
+    "thankYou": {
+      "title": "Thank You for Choosing Kalankash!",
+      "message": "We appreciate your business and look forward to serving you again."
+    }
+  },
+  "wishlist": {
+    "meta": {
+      "title": "My Wishlist - Kalankash",
+      "description": "Manage your saved products and wishlist items"
+    },
+    "title": "My Wishlist",
+    "empty": "Your wishlist is empty",
+    "emptyDescription": "Save products you love to buy them later.",
+    "startShopping": "Start Shopping",
+    "addAllToCart": "Add All to Cart",
+    "clearAll": "Clear All",
+    "continueShopping": "Continue Shopping",
+    "removedFromWishlist": "Removed from wishlist",
+    "cleared": "Wishlist cleared",
+    "itemsAddedToCart": "items added to cart",
+    "tips": {
+      "title": "Wishlist Tips",
+      "saveForLater": "Save for Later",
+      "saveForLaterDesc": "Keep track of products you want to buy in the future.",
+      "shareList": "Share Your List",
+      "shareListDesc": "Share your wishlist with friends and family for gift ideas.",
+      "priceAlerts": "Price Alerts",
+      "priceAlertsDesc": "Get notified when items in your wishlist go on sale.",
+      "quickAdd": "Quick Add",
+      "quickAddDesc": "Add items to your cart directly from your wishlist."
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try Again",
+    "close": "Close",
+    "save": "Save",
+    "cancel": "Cancel",
+    "next": "Next",
+    "previous": "Previous",
+    "back": "Back",
+    "viewAll": "View All",
+    "showMore": "Show More",
+    "showLess": "Show Less"
+  }
+}

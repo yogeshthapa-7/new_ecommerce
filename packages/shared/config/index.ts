@@ -1,0 +1,2 @@
+export const PUBLIC_API_URL =
+  process.env.NEXT_PUBLIC_API_URL || "http://not-defined.env";

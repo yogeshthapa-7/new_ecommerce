@@ -1,0 +1,33 @@
+{
+  "extends": "@lapsi/typescript-config/nextjs.json",
+  "compilerOptions": {
+    "composite": true,
+    "baseUrl": ".",
+    "rootDir": "../..",
+    "paths": {
+      "@/*": ["./*"],
+      "@lapsi/ui/*": ["../../packages/ui/src/*"],
+      "@lapsi/shared/*": ["../../packages/shared/*"],
+      "@lapsi/portal-domain/*": ["../../packages/portal-domain/*"]
+    },
+    "plugins": [
+      {
+        "name": "next"
+      }   
+    ]
+  },
+  "include": [
+    "next-env.d.ts",
+    "next.config.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    "../../packages/ui/src/**/*.ts",
+    "../../packages/ui/src/**/*.tsx",
+    "../../packages/shared/**/*.ts",
+    "../../packages/shared/**/*.tsx",
+    "../../packages/portal-domain/**/*.ts",
+    "../../packages/portal-domain/**/*.tsx"
+  ],
+  "exclude": ["node_modules"]
+}

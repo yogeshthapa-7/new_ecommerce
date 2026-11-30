@@ -1,0 +1,16 @@
+{
+  "extends": "@lapsi/typescript-config/react-library.json",
+  "compilerOptions": {
+    "composite": true,
+    "baseUrl": ".",
+    "paths": {
+      "@lapsi/portal-domain/*": ["*"]
+    }
+  },
+  "include": ["."],
+  "exclude": ["node_modules", "dist"],
+  "references": [
+    { "path": "../shared" },
+    { "path": "../ui" }
+  ]
+}

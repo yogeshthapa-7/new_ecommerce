@@ -1,0 +1,196 @@
+
+> shadcn-ui-monorepo@0.0.1 build /home/user/ecommerce-ui
+> turbo build
+
+turbo 2.5.6
+
+• Packages in scope: @lapsi/ecommerce-domain, @lapsi/eslint-config, @lapsi/portal-domain, @lapsi/shared, @lapsi/typescript-config, @lapsi/ui, backoffice, customer, portal, portal-admin
+• Running build in 10 packages
+• Remote caching disabled
+portal-admin:build: cache miss, executing 53742699efa4a66d
+customer:build: cache miss, executing caedd01c66a25692
+backoffice:build: cache miss, executing 89bedafd902637ff
+portal:build: cache miss, executing fc7057deeac9a8c0
+portal-admin:build: 
+portal-admin:build: > portal-admin@0.0.1 build /home/user/ecommerce-ui/apps/portal-admin
+portal-admin:build: > next build
+portal-admin:build: 
+customer:build: 
+customer:build: > customer@0.0.1 build /home/user/ecommerce-ui/apps/customer
+customer:build: > next build
+customer:build: 
+backoffice:build: 
+backoffice:build: > backoffice@0.0.1 build /home/user/ecommerce-ui/apps/backoffice
+backoffice:build: > next build
+backoffice:build: 
+portal:build: 
+portal:build: > portal@0.0.1 build /home/user/ecommerce-ui/apps/portal
+portal:build: > next build
+portal:build: 
+backoffice:build:  ⚠ Invalid next.config.mjs options detected: 
+backoffice:build:  ⚠     Unrecognized key(s) in object: 'optimizeFonts'
+backoffice:build:  ⚠ See more info here: https://nextjs.org/docs/messages/invalid-next-config
+customer:build:  ⚠ Invalid next.config.mjs options detected: 
+customer:build:  ⚠     Unrecognized key(s) in object: 'optimizeFonts'
+customer:build:  ⚠ See more info here: https://nextjs.org/docs/messages/invalid-next-config
+portal-admin:build:  ⚠ Invalid next.config.mjs options detected: 
+portal-admin:build:  ⚠     Unrecognized key(s) in object: 'optimizeFonts'
+portal-admin:build:  ⚠ See more info here: https://nextjs.org/docs/messages/invalid-next-config
+portal:build:  ⚠ Invalid next.config.mjs options detected: 
+portal:build:  ⚠     Unrecognized key(s) in object: 'optimizeFonts'
+portal:build:  ⚠ See more info here: https://nextjs.org/docs/messages/invalid-next-config
+backoffice:build:    ▲ Next.js 15.5.2
+backoffice:build: 
+portal-admin:build:    ▲ Next.js 15.5.2
+portal-admin:build: 
+customer:build:    ▲ Next.js 15.5.2
+customer:build: 
+portal:build:    ▲ Next.js 15.5.2
+portal:build: 
+customer:build:    Creating an optimized production build ...
+portal-admin:build:    Creating an optimized production build ...
+backoffice:build:    Creating an optimized production build ...
+portal:build:    Creating an optimized production build ...
+customer:build: getaddrinfo EAI_AGAIN fonts.googleapis.com
+customer:build: 
+customer:build: Retrying 1/3...
+customer:build: getaddrinfo EAI_AGAIN fonts.googleapis.com
+customer:build: 
+customer:build: Retrying 1/3...
+customer:build: getaddrinfo EAI_AGAIN fonts.googleapis.com
+customer:build: 
+customer:build: Retrying 2/3...
+customer:build: getaddrinfo EAI_AGAIN fonts.googleapis.com
+customer:build: 
+customer:build: Retrying 2/3...
+customer:build: getaddrinfo EAI_AGAIN fonts.googleapis.com
+customer:build: 
+customer:build: Retrying 3/3...
+customer:build: getaddrinfo EAI_AGAIN fonts.googleapis.com
+customer:build: 
+customer:build: Retrying 3/3...
+portal-admin:build: getaddrinfo EAI_AGAIN fonts.googleapis.com
+portal-admin:build: 
+portal-admin:build: Retrying 1/3...
+portal-admin:build: getaddrinfo EAI_AGAIN fonts.googleapis.com
+portal-admin:build: 
+portal-admin:build: Retrying 1/3...
+portal-admin:build: getaddrinfo EAI_AGAIN fonts.googleapis.com
+portal-admin:build: 
+portal-admin:build: Retrying 2/3...
+portal-admin:build: getaddrinfo EAI_AGAIN fonts.googleapis.com
+portal-admin:build: 
+portal-admin:build: Retrying 2/3...
+portal:build: getaddrinfo EAI_AGAIN fonts.googleapis.com
+portal:build: 
+portal:build: Retrying 1/3...
+portal:build: getaddrinfo EAI_AGAIN fonts.googleapis.com
+portal:build: 
+portal:build: Retrying 1/3...
+portal:build: getaddrinfo EAI_AGAIN fonts.googleapis.com
+portal:build: 
+portal:build: Retrying 2/3...
+portal:build: getaddrinfo EAI_AGAIN fonts.googleapis.com
+portal:build: 
+portal:build: Retrying 2/3...
+customer:build: [Error: getaddrinfo EAI_AGAIN fonts.googleapis.com] {
+customer:build:   errno: -3001,
+customer:build:   code: 'EAI_AGAIN',
+customer:build:   syscall: 'getaddrinfo',
+customer:build:   hostname: 'fonts.googleapis.com'
+customer:build: }
+customer:build: [Error: getaddrinfo EAI_AGAIN fonts.googleapis.com] {
+customer:build:   errno: -3001,
+customer:build:   code: 'EAI_AGAIN',
+customer:build:   syscall: 'getaddrinfo',
+customer:build:   hostname: 'fonts.googleapis.com'
+customer:build: }
+portal-admin:build: getaddrinfo EAI_AGAIN fonts.googleapis.com
+portal-admin:build: 
+portal-admin:build: Retrying 3/3...
+portal-admin:build: getaddrinfo EAI_AGAIN fonts.googleapis.com
+portal-admin:build: 
+portal-admin:build: Retrying 3/3...
+portal:build: getaddrinfo EAI_AGAIN fonts.googleapis.com
+portal:build: 
+portal:build: Retrying 3/3...
+portal:build: getaddrinfo EAI_AGAIN fonts.googleapis.com
+portal:build: 
+portal:build: Retrying 3/3...
+portal-admin:build: [Error: getaddrinfo EAI_AGAIN fonts.googleapis.com] {
+portal-admin:build:   errno: -3001,
+portal-admin:build:   code: 'EAI_AGAIN',
+portal-admin:build:   syscall: 'getaddrinfo',
+portal-admin:build:   hostname: 'fonts.googleapis.com'
+portal-admin:build: }
+portal-admin:build: [Error: getaddrinfo EAI_AGAIN fonts.googleapis.com] {
+portal-admin:build:   errno: -3001,
+portal-admin:build:   code: 'EAI_AGAIN',
+portal-admin:build:   syscall: 'getaddrinfo',
+portal-admin:build:   hostname: 'fonts.googleapis.com'
+portal-admin:build: }
+portal:build: [Error: getaddrinfo EAI_AGAIN fonts.googleapis.com] {
+portal:build:   errno: -3001,
+portal:build:   code: 'EAI_AGAIN',
+portal:build:   syscall: 'getaddrinfo',
+portal:build:   hostname: 'fonts.googleapis.com'
+portal:build: }
+portal:build: [Error: getaddrinfo EAI_AGAIN fonts.googleapis.com] {
+portal:build:   errno: -3001,
+portal:build:   code: 'EAI_AGAIN',
+portal:build:   syscall: 'getaddrinfo',
+portal:build:   hostname: 'fonts.googleapis.com'
+portal:build: }
+backoffice:build: getaddrinfo EAI_AGAIN fonts.googleapis.com
+backoffice:build: 
+backoffice:build: Retrying 1/3...
+backoffice:build: getaddrinfo EAI_AGAIN fonts.googleapis.com
+backoffice:build: 
+backoffice:build: Retrying 1/3...
+backoffice:build: getaddrinfo EAI_AGAIN fonts.googleapis.com
+backoffice:build: 
+backoffice:build: Retrying 2/3...
+backoffice:build: getaddrinfo EAI_AGAIN fonts.googleapis.com
+backoffice:build: 
+backoffice:build: Retrying 2/3...
+backoffice:build: getaddrinfo EAI_AGAIN fonts.googleapis.com
+backoffice:build: 
+backoffice:build: Retrying 3/3...
+backoffice:build: getaddrinfo EAI_AGAIN fonts.googleapis.com
+backoffice:build: 
+backoffice:build: Retrying 3/3...
+backoffice:build: [Error: getaddrinfo EAI_AGAIN fonts.googleapis.com] {
+backoffice:build:   errno: -3001,
+backoffice:build:   code: 'EAI_AGAIN',
+backoffice:build:   syscall: 'getaddrinfo',
+backoffice:build:   hostname: 'fonts.googleapis.com'
+backoffice:build: }
+backoffice:build: [Error: getaddrinfo EAI_AGAIN fonts.googleapis.com] {
+backoffice:build:   errno: -3001,
+backoffice:build:   code: 'EAI_AGAIN',
+backoffice:build:   syscall: 'getaddrinfo',
+backoffice:build:   hostname: 'fonts.googleapis.com'
+backoffice:build: }
+customer:build: Failed to compile.
+customer:build: 
+customer:build: app/layout.tsx
+customer:build: `next/font` error:
+customer:build: Failed to fetch `Geist` from Google Fonts.
+customer:build: 
+customer:build: app/layout.tsx
+customer:build: `next/font` error:
+customer:build: Failed to fetch `Geist Mono` from Google Fonts.
+customer:build: 
+customer:build: 
+customer:build: > Build failed because of webpack errors
+customer:build:  ELIFECYCLE  Command failed with exit code 1.
+customer:build: ERROR: command finished with error: command (/home/user/ecommerce-ui/apps/customer) /root/.local/share/pnpm/.tools/pnpm/10.4.1/bin/pnpm run build exited (1)
+customer#build: command (/home/user/ecommerce-ui/apps/customer) /root/.local/share/pnpm/.tools/pnpm/10.4.1/bin/pnpm run build exited (1)
+
+ Tasks:    0 successful, 4 total
+Cached:    0 cached, 4 total
+  Time:    12.967s 
+Failed:    customer#build
+
+ ERROR  run failed: command  exited (1)
+ ELIFECYCLE  Command failed with exit code 1.

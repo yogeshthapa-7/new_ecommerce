@@ -1,0 +1,15 @@
+{
+  "extends": "@lapsi/typescript-config/react-library.json",
+  "compilerOptions": {
+    "composite": true,
+    "paths": {
+      "@lapsi/ecommerce-domain/*": ["./*"]
+    }
+  },
+  "include": ["."],
+  "exclude": ["node_modules", "dist"],
+  "references": [
+    { "path": "../shared" },
+    { "path": "../ui" }
+  ]
+}

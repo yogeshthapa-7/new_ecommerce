@@ -1,0 +1,348 @@
+Software Requirements Specification (SRS)
+?
+Contents
+Introduction	3
+Purpose	3
+Major Functions	3
+Stakeholders	3
+Definitions	4
+Product Description	4
+Summary	4
+Functional Requirements	5
+Technology Stack	10
+Integrations	10
+Non-Functional Requirements	10
+Performance	10
+Scalability	10
+Security	10
+Usability	11
+Maintainability	11
+User Stories	11
+Data Requirements	11
+Key Entities	11
+ER Diagram	11
+Constraints	11
+Sitemap	12
+Future Scope	14
+
+?
+Introduction
+Purpose
+This document defines the requirement for Kalankash – a multi-vendor eCommerce platform 
+where multiple vendors can register and manage their products and order, and customers can 
+browse and purchase products from various vendors in a single platform.
+Major Functions
+a)	Multi-vendor onboarding system
+b)	Vendor Store Management 
+c)	Admin Portal with Vendor Management
+d)	Online & Offline payment integration – eSewa, Khalti, COD
+e)	Delivery Order System
+f)	Discount and Coupon Issuing Feature
+g)	Ratings and Reviews
+h)	Marketing activities, such as banners, advertisements for vendors and admins
+i)	Payment, Shipping and Tax Methods
+j)	Product Management with Categorization with Barcode Generation and Tagging
+a.	Multiple Image Support
+b.	Categorize - featured products, sale products, or new products
+c.	configurable measure weights and dimensions;
+k)	Basic Chat or Messaging Integration of Customers and Vendors
+l)	SMS and Email Integration for registration, order confirmation and delivery.
+m)	Stock Management for Vendors
+n)	SEO Implementation
+o)	Google Analytics Integration
+Stakeholders
+*	Store Owners/Vendors: Create and manage products and inventory.
+*	Customers: View and Order Products.
+*	Admin Users: Oversee platform operations and support.
+*	Manager: Create and manage ads, banners and overview vendor transactions.
+Definitions
+Store Owners/Vendors
+A user who sells products on the platform.
+Customer
+A user who purchases products.
+Admin
+A superuser with access to platform-wide features.
+SEO
+Search engine optimization. Used to effectively provide the product 
+results in search engines.
+COD
+Cash on Delivery
+SKU
+Stock Keeping Unit – Identifier to uniquely tag product in the 
+platform
+Product Description
+Summary
+The product will be a web-based application with three sections
+a.	Admin Portal
+b.	Manager Portal
+c.	Vendor Portal
+d.	Customer Portal
+
+
+Functional Requirements
+1. User Management
+1.1 User Registration and Authentication
+*	FR1.1.1: The system shall allow users to register with email/mobile, password, and basic 
+profile information
+*	FR1.1.3: The system shall implement email or SMS verification for new accounts
+*	FR1.1.4: The system shall allow password reset via email
+*	FR1.1.5: The system shall support two-factor authentication (2FA) via SMS/email
+*	FR1.1.6: The system shall maintain session management with appropriate timeouts
+1.2 User Profiles
+*	FR1.2.1: The system shall allow users to create and manage their profiles
+*	FR1.2.3: The system shall maintain address book functionality for multiple addresses
+*	FR1.2.4: The system shall track order history
+1.3 Role-Based Access Control
+*	FR1.3.1: The system shall support four distinct user roles: admin, manager, vendor, and 
+customer
+*	FR1.3.2: The system shall enforce role-based access controls for all system functions
+*	FR1.3.3: The system shall allow admins to assign/revoke roles and permissions
+*	FR1.3.4: The system shall maintain audit logs for all permission changes
+2. Vendor Management
+2.1 Vendor Registration and Onboarding
+*	FR2.1.1: The system shall provide a dedicated vendor registration form with business 
+details
+*	FR2.1.2: The system shall require verification documents from vendors (company 
+registration, pan/vat document)
+*	FR2.1.3: The system shall implement an admin approval workflow for new vendor 
+registrations
+*	FR2.1.4: The system shall allow vendors to set up their store profiles with branding 
+elements
+*	FR2.1.5: The system shall onboard vendors with initial tutorial and documentation
+2.2 Vendor Store Management
+*	FR2.2.1: The system shall provide vendors with a dedicated dashboard
+*	FR2.2.3: The system shall enable vendors to manage store policies (returns, shipping)
+*	FR2.2.4: The system shall track store performance metrics and provide analytics
+*	FR2.2.5: The system shall allow vendors to set operating hours and vacation mode
+2.3 Vendor Financial Management
+*	FR2.3.1: The system shall calculate and display commission rates for vendors
+*	FR2.3.2: The system shall provide detailed transaction history and financial reports
+3. Product Management
+3.1 Product Creation and Editing
+*	FR3.1.1: The system shall allow vendors to create and manage product listings
+*	FR3.1.2: The system shall support multiple image uploads per product
+*	FR3.1.3: The system shall enable rich text descriptions with formatting options
+*	FR3.1.4: The system shall generate and manage unique SKUs and barcodes
+*	FR3.1.5: The system shall support product variants (size, color, material)
+*	FR3.1.6: The system shall allow vendors to set pricing strategies (regular, sale, bulk)
+3.2 Product Categorization
+*	FR3.2.1: The system shall maintain a hierarchical category structure
+*	FR3.2.2: The system shall allow products to be assigned to multiple categories
+*	FR3.2.3: The system shall support product tagging for improved searchability
+*	FR3.2.4: The system shall provide category-specific attributes
+*	FR3.2.5: The system shall allow admins to manage the category taxonomy
+3.3 Inventory Management
+*	FR3.3.1: The system shall track stock levels in real-time
+*	FR3.3.2: The system shall provide low-stock notifications based on thresholds
+*	FR3.3.4: The system shall maintain inventory history logs
+*	FR3.3.5: The system shall support inventory reservations during checkout
+*	FR3.3.6: The system shall handle out-of-stock behavior (backorder, notify, hide)
+4. Shopping Experience
+4.1 Product Discovery
+*	FR4.1.1: The system shall provide advanced search functionality with filters
+*	FR4.1.2: The system shall implement product recommendation algorithms
+*	FR4.1.3: The system shall support browsing by category, brand, and collections
+*	FR4.1.4: The system shall display featured, new, and sale products on the homepage
+4.2 Shopping Cart
+*	FR4.2.1: The system shall implement a persistent shopping cart
+*	FR4.2.2: The system shall allow customers to modify quantities and remove items
+*	FR4.2.3: The system shall calculate totals with tax and shipping estimates
+5. Checkout and Payment
+5.1 Checkout Process
+*	FR5.1.1: The system shall provide a streamlined multi-step checkout process
+*	FR5.1.3: The system shall allow customers to select shipping and payment methods
+*	FR5.1.4: The system shall validate address information in real-time
+*	FR5.1.5: The system shall display order summary with itemized costs
+*	FR5.1.6: The system shall implement order confirmation with email notification
+5.2 Payment Processing
+*	FR5.2.1: The system shall integrate with multiple payment gateways (eSewa, Khalti)
+*	FR5.2.2: The system shall support Cash on Delivery (COD) option
+*	FR5.2.3: The system shall handle payment verification and confirmation
+*	FR5.2.4: The system shall process refunds and partial refunds
+6. Order Management
+6.1 Order Processing
+*	FR6.1.1: The system shall generate unique order IDs and maintain order history
+*	FR6.1.2: The system shall distribute order items to respective vendors
+*	FR6.1.3: The system shall track order status throughout the fulfillment lifecycle
+*	FR6.1.6: The system shall generate invoices and packing slips
+6.2 Shipping and Delivery
+*	FR6.2.1: The system shall calculate shipping costs based on weight, dimensions, and 
+location
+*	FR6.2.2: The system shall support multiple shipping methods with different rates
+*	FR6.2.3: The system shall generate shipping labels and documentation
+*	FR6.2.4: The system shall provide order tracking information to customers
+*	FR6.2.5: The system shall allow split shipments for multi-vendor orders
+*	FR6.2.6: The system shall support delivery scheduling options
+7. Customer Engagement
+7.1 Ratings and Reviews
+*	FR7.1.1: The system shall allow customers to rate and review products
+*	FR7.1.2: The system shall implement review moderation workflow
+*	FR7.1.3: The system shall support media attachments in reviews
+*	FR7.1.4: The system shall allow vendors to respond to reviews
+*	FR7.1.5: The system shall calculate and display average ratings
+*	FR7.1.6: The system shall implement verified purchase badges for reviews
+7.3 Notifications
+*	FR7.3.1: The system shall send order status update notifications
+*	FR7.3.3: The system shall send shipping and delivery notifications
+*	FR7.3.5: The system shall provide in-app notifications center
+*	FR7.3.6: The system shall support SMS notifications for critical updates
+8. Marketing and Promotion
+8.1 Advertisement Management
+*	FR8.1.1: The system shall support banner advertisement placement
+8.2 SEO and Marketing Tools
+*	FR8.2.1: The system shall implement SEO-friendly URLs and metadata
+*	FR8.2.2: The system shall generate sitemaps automatically
+9. Analytics and Reporting
+9.1 Vendor Analytics
+*	FR9.1.1: The system shall provide sales dashboards with key metrics
+*	FR9.1.2: The system shall generate periodic sales reports
+*	FR9.1.3: The system shall analyze product performance trends
+*	FR9.1.4: The system shall track inventory turnover rates
+*	FR9.1.5: The system shall provide customer demographic insights
+*	FR9.1.6: The system shall offer competitive analysis tools
+9.2 Admin Analytics
+*	FR9.2.1: The system shall monitor platform-wide performance metrics
+*	FR9.2.2: The system shall track vendor performance comparisons
+*	FR9.2.3: The system shall analyze commission and revenue streams
+*	FR9.2.4: The system shall provide user acquisition and retention metrics
+*	FR9.2.5: The system shall generate financial reconciliation reports
+10. System Administration
+10.1 Platform Settings
+*	FR10.1.1: The system shall provide configuration options for tax rates and rules
+*	FR10.1.3: The system shall support commission structure configuration
+10.2 Security and Compliance
+*	FR10.2.1: The system shall maintain audit logs for critical operations
+*	FR10.2.5: The system shall enforce secure password policies
+*	FR10.2.6: The system shall implement rate limiting and bot protection
+
+?
+Technology Stack
+Frontend (Web UI)
+React with Next.js using Typescript
+Backend Service
+.NET Core
+Database
+Postgres or SQL Server
+Analytics
+Google Analytics/Facebook Pixel
+Hosting
+Cloudflare, VPS Services
+Integrations
+Payment Integration
+eSewa/Khalti
+Push Notifications
+Firebase
+Email Service
+SendGrid or SMTP
+SMS Service
+Sparrow SMS
+
+Non-Functional Requirements
+Performance
+*	Page load time (<2 seconds for 80% of pages)
+*	Product listing scalability (handling 500,000 SKUs)
+Scalability
+*	System should scale horizontally with growing vendors and traffic
+Security
+*	HTTPS enforcement
+*	Role-based access control
+*	SQL Injection, XSS protection
+*	Encrypted password and secure payment data handling
+Usability
+*	Responsive UI for mobile and desktop
+*	Intuitive navigation and UX
+Maintainability
+*	Modular architecture
+*	Clear documentation and version control
+
+User Stories
+Data Requirements
+Key Entities
+ER Diagram
+
+Constraints
+
+?
+Sitemap
+ 
+?
+ 
+
+?
+Future Scope
+*	Mobile Apps
+*	Card Payment Integration
+*	International Shipping
+*	Multi-language Support
+*	Messaging and Communication
+FR7.2.1: The system shall provide a messaging system between customers and vendors
+FR7.2.2: The system shall support product inquiries with context
+FR7.2.3: The system shall maintain message history and threading
+FR7.2.4: The system shall provide notification for new messages
+FR7.2.5: The system shall implement auto-responses for common questions
+FR7.2.6: The system shall provide message templates for vendors
+*	Discount and Promotions
+FR5.3.1: The system shall support coupon code generation and redemption
+FR5.3.2: The system shall implement various discount types (percentage, fixed amount)
+FR5.3.3: The system shall support automatic discounts based on rules
+FR5.3.4: The system shall handle time-limited promotions and flash sales
+FR5.3.5: The system shall allow vendor-specific and platform-wide promotions
+FR5.3.6: The system shall support bundled pricing and quantity discounts
+*	 Returns and Refunds
+FR6.3.1: The system shall support return requests with reason codes
+FR6.3.2: The system shall implement approval workflow for returns
+FR6.3.3: The system shall generate return labels and documentation
+FR6.3.4: The system shall process refunds to original payment method
+FR6.3.5: The system shall support partial returns and exchanges
+FR6.3.6: The system shall maintain return policy configurations per vendor
+*	Notifications
+FR7.3.4: The system shall support marketing notifications with opt-out
+FR7.3.2: The system shall notify customers about price drops for watched items
+*	Advertisement Management
+FR8.1.2: The system shall allow vendors to purchase ad space with approval workflow
+FR8.1.3: The system shall implement ad scheduling and rotation
+FR8.1.4: The system shall track impressions and click-through rates
+FR8.1.5: The system shall support targeted advertisements
+FR8.1.6: The system shall provide ad performance analytics
+*	SEO & Marketing Tools
+FR8.2.3: The system shall support schema markup for products
+FR8.2.4: The system shall provide social sharing functionality
+FR8.2.5: The system shall support email marketing campaign integration
+FR8.2.6: The system shall implement product feed generation for marketplaces
+*	Loyalty and Rewards
+FR8.3.1: The system shall implement a points-based loyalty program
+FR8.3.2: The system shall track customer referrals and provide incentives
+FR8.3.3: The system shall support tiered customer levels with benefits
+FR8.3.4: The system shall allow points redemption for discounts
+FR8.3.5: The system shall provide loyalty status visibility to customers
+FR8.3.6: The system shall support birthday/anniversary rewards
+*	Customer Analytics
+FR9.3.1: The system shall track user behavior and navigation patterns
+FR9.3.2: The system shall analyze search queries and results
+FR9.3.3: The system shall identify abandoned cart patterns
+FR9.3.4: The system shall implement A/B testing functionality
+FR9.3.5: The system shall provide heatmaps and session recordings
+FR9.3.6: The system shall track conversion funnels and drop-off points
+*	Platform Settings
+FR10.1.2: The system shall allow customization of email templates
+FR10.1.4: The system shall provide currency and language settings
+FR10.1.5: The system shall maintain system-wide policies and terms
+FR10.1.6: The system shall allow customization of platform appearance
+*	Security and Compliance
+FR10.2.2: The system shall implement data privacy compliance tools
+FR10.2.3: The system shall provide backup and restore functionality
+FR10.2.4: The system shall support API key management for integrations
+*	Content Management
+FR10.3.1: The system shall provide CMS functionality for static pages
+FR10.3.2: The system shall support blog/article publishing functionality
+FR10.3.3: The system shall maintain FAQ and help documentation
+FR10.3.4: The system shall allow management of homepage layout and content
+FR10.3.5: The system shall provide multimedia asset management
+FR10.3.6: The system shall support multilingual content management
+
+
+Nepali Developers Pvt. Ltd.
+
+
+
+

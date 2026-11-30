@@ -1,0 +1,31 @@
+{
+  "extends": "@lapsi/typescript-config/nextjs.json",
+  "compilerOptions": {
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "composite": true,
+    "rootDir": "../..",
+    "paths": {
+      "@/*": ["./*"],
+      "@lapsi/ui/*": ["../../packages/ui/src/*"],
+      "@lapsi/shared/*": ["../../packages/shared/*"],
+      "@lapsi/ecommerce-domain/*": ["../../packages/ecommerce-domain/*"]
+    },
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ]
+  },
+  "include": [
+    "next-env.d.ts",
+    "next.config.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    "../../packages/**/*.ts",
+    "../../packages/**/*.css",
+    "../../packages/**/*.tsx"
+  ],
+  "exclude": ["node_modules"]
+}
