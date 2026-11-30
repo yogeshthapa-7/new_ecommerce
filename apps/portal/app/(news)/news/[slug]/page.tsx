@@ -21,8 +21,8 @@ export default function NewsDetailPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = use(params);
-  const { useGetBySlug } = useApiService("news-public");
-  const { useGetRelatedNews } = useApiService("news-public/GetRelatedNews");
+  const { useGetBySlug } = useApiService("NewsPublic");
+  const { useGetRelatedNews } = useApiService("NewsPublic/GetRelatedNews");
 
   const {
     data: news,

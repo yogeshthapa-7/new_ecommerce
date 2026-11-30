@@ -30,7 +30,7 @@ export function Header() {
   const [isMobileNavOpen, setIsMobileNavOpen] = useState(false);
 
   const { useGetPaginatedList: useGetCategories } = useApiService(
-    "news-public/categorieslistpublic"
+    "NewsPublic/categorieslistpublic"
   );
   const { data: categoriesData, isLoading: categoriesLoading } =
     useGetCategories<NewsCategoryDto>({
@@ -41,7 +41,7 @@ export function Header() {
 
   const [centreList, setCentreList] = useState<CentreListDto[]>([]);
   const { apiService: centreApiService } = useApiService(
-    "centre-public/Centre"
+    "CentrePublic/Centre"
   );
   useEffect(() => {
     const fetchCentreList = async () => {

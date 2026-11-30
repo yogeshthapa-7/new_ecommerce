@@ -33,7 +33,7 @@ export function Sidebar() {
   const fetchNewsData = async (endpoint: string) => {
     try {
       const response = await fetch(
-        `${PUBLIC_API_URL}/api/v1/news-public/${endpoint}`
+        `${PUBLIC_API_URL}/api/v1/NewsPublic/${endpoint}`
       );
       if (!response.ok) {
         throw new Error(`Failed to fetch ${endpoint}`);

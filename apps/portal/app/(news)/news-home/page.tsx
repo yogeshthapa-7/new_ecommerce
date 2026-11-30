@@ -34,7 +34,7 @@ const useNewsHomeData = () => {
   const fetchNewsData = async (endpoint: string) => {
     try {
       const response = await fetch(
-        `${PUBLIC_API_URL}/api/news-public/${endpoint}`
+        `${PUBLIC_API_URL}/api/NewsPublic/${endpoint}`
       );
       if (!response.ok) {
         throw new Error(`Failed to fetch ${endpoint}`);

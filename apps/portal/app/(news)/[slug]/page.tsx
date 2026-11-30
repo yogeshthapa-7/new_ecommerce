@@ -29,7 +29,7 @@ import { use, useEffect, useState } from "react";
 // Custom hook for category page data
 const useCategoryPageData = (slug: string) => {
   const { useGetPaginatedList: useGetCategories } = useApiService(
-    "news-public/categorieslistpublic"
+    "NewsPublic/categorieslistpublic"
   );
   const [category, setCategory] = useState<NewsCategoryDto | null>(null);
   const [categoryNews, setCategoryNews] = useState<NewsDto[]>([]);
@@ -47,7 +47,7 @@ const useCategoryPageData = (slug: string) => {
   const fetchCategoryNews = async (categoryId: number) => {
     try {
       const response = await fetch(
-        `${PUBLIC_API_URL}/api/news-public/category/${categoryId}`
+        `${PUBLIC_API_URL}/api/NewsPublic/category/${categoryId}`
       );
       if (!response.ok) {
         throw new Error(`Failed to fetch category news`);

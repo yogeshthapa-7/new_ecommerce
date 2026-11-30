@@ -22,7 +22,7 @@ export function MobileNav({ isOpen, onClose }: MobileNavProps) {
   const [searchQuery, setSearchQuery] = useState("");
 
   const { useGetPaginatedList: useGetCategories } = useApiService(
-    "news-public/categorieslistpublic"
+    "NewsPublic/categorieslistpublic"
   );
   const { data: categoriesData, isLoading: categoriesLoading } =
     useGetCategories<NewsCategoryDto>({

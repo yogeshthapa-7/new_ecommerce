@@ -41,7 +41,7 @@ export interface CategoryListParams {
 export const useCategoriesApi = () => {
   const apiService = useApiService("news-category");
   const api = new ApiService(
-    `${process.env.NEXT_PUBLIC_API_URL}/api/v1/news-public`
+    `${process.env.NEXT_PUBLIC_API_URL}/api/v1/NewsPublic`
   );
 
   const paginatedRequest: PaginatedRequest = {page:1,pageSize:10}

@@ -111,7 +111,7 @@ export default function AboutPage() {
   const fetchOrganizationData = async (endpoint: string) => {
     try {
       const response = await fetch(
-        `${PUBLIC_API_URL}/api/v1/centre-public/GetCentreById?centreId=${id}`
+        `${PUBLIC_API_URL}/api/v1/CentrePublic/GetCentreById?centreId=${id}`
       );
       if (!response.ok) {
         throw new Error(`Failed to fetch ${endpoint}`);

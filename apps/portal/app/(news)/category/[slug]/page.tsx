@@ -41,7 +41,7 @@ const useCategoryPageData = (slug: string) => {
     const fetchCategoryCounts = async () => {
       try {
         const response = await fetch(
-          `${PUBLIC_API_URL}/api/v1/news-public/category-count`
+          `${PUBLIC_API_URL}/api/v1/NewsPublic/category-count`
         );
         if (response.ok) {
           const counts = await response.json();
@@ -64,7 +64,7 @@ const useCategoryPageData = (slug: string) => {
 
       try {
         const response = await fetch(
-          `${PUBLIC_API_URL}/api/v1/news-public/category/slug/${slug}`
+          `${PUBLIC_API_URL}/api/v1/NewsPublic/category/slug/${slug}`
         );
         if (!response.ok) {
           throw new Error(`Failed to fetch news for category ${slug}`);

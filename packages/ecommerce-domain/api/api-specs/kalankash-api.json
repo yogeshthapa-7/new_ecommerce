@@ -2071,7 +2071,7 @@
         }
       }
     },
-    "/api/v1/centre-public/GetCentreById": {
+    "/api/v1/CentrePublic/GetCentreById": {
       "get": {
         "tags": ["CentrePublic"],
         "parameters": [
@@ -2091,7 +2091,7 @@
         }
       }
     },
-    "/api/v1/centre-public/GetCentreBySlug": {
+    "/api/v1/CentrePublic/GetCentreBySlug": {
       "get": {
         "tags": ["CentrePublic"],
         "parameters": [
@@ -2110,7 +2110,7 @@
         }
       }
     },
-    "/api/v1/centre-public/Centre": {
+    "/api/v1/CentrePublic/Centre": {
       "get": {
         "tags": ["CentrePublic"],
         "parameters": [
@@ -2186,7 +2186,7 @@
         }
       }
     },
-    "/api/v1/centre-public/centre/{slug}/departments": {
+    "/api/v1/CentrePublic/centre/{slug}/departments": {
       "get": {
         "tags": ["CentrePublic"],
         "parameters": [
@@ -5758,7 +5758,7 @@
         }
       }
     },
-    "/api/v1/news-public/category/{categoryId}": {
+    "/api/v1/NewsPublic/category/{categoryId}": {
       "get": {
         "tags": ["NewsPublic"],
         "parameters": [
@@ -5779,7 +5779,7 @@
         }
       }
     },
-    "/api/v1/news-public/category/slug/{slug}": {
+    "/api/v1/NewsPublic/category/slug/{slug}": {
       "get": {
         "tags": ["NewsPublic"],
         "parameters": [
@@ -5799,7 +5799,7 @@
         }
       }
     },
-    "/api/v1/news-public/breaking": {
+    "/api/v1/NewsPublic/breaking": {
       "get": {
         "tags": ["NewsPublic"],
         "responses": {
@@ -5809,7 +5809,7 @@
         }
       }
     },
-    "/api/v1/news-public/featured": {
+    "/api/v1/NewsPublic/featured": {
       "get": {
         "tags": ["NewsPublic"],
         "responses": {
@@ -5819,7 +5819,7 @@
         }
       }
     },
-    "/api/v1/news-public/today": {
+    "/api/v1/NewsPublic/today": {
       "get": {
         "tags": ["NewsPublic"],
         "responses": {
@@ -5829,7 +5829,7 @@
         }
       }
     },
-    "/api/v1/news-public/category-count": {
+    "/api/v1/NewsPublic/category-count": {
       "get": {
         "tags": ["NewsPublic"],
         "responses": {
@@ -5839,7 +5839,7 @@
         }
       }
     },
-    "/api/v1/news-public/detail/{id}": {
+    "/api/v1/NewsPublic/detail/{id}": {
       "get": {
         "tags": ["NewsPublic"],
         "parameters": [
@@ -5860,7 +5860,7 @@
         }
       }
     },
-    "/api/v1/news-public/detail/slug/{slug}": {
+    "/api/v1/NewsPublic/detail/slug/{slug}": {
       "get": {
         "tags": ["NewsPublic"],
         "parameters": [
@@ -5880,7 +5880,7 @@
         }
       }
     },
-    "/api/v1/news-public/categorieslistpublic": {
+    "/api/v1/NewsPublic/categorieslistpublic": {
       "get": {
         "tags": ["NewsPublic"],
         "parameters": [
@@ -5956,7 +5956,7 @@
         }
       }
     },
-    "/api/v1/news-public/categories": {
+    "/api/v1/NewsPublic/categories": {
       "get": {
         "tags": ["NewsPublic"],
         "parameters": [
@@ -6032,7 +6032,7 @@
         }
       }
     },
-    "/api/v1/news-public/GetRelatedNews/{slug}": {
+    "/api/v1/NewsPublic/GetRelatedNews/{slug}": {
       "get": {
         "tags": ["NewsPublic"],
         "parameters": [
