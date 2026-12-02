@@ -8,7 +8,6 @@ import {
 import { FormActions } from "@lapsi/ui/blocks/crud/generic-create-form";
 import {
   Card,
-  CardAction,
   CardContent,
   CardDescription,
   CardFooter,
@@ -35,15 +34,12 @@ export default function Page({
     <Card>
       <CardHeader>
         <CardTitle>{config.meta.title} </CardTitle>
-        <CardDescription>{config.meta.subtitle}</CardDescription>
-        <CardAction>
-          <FormActions formId={formId} />
-        </CardAction>
-      </CardHeader>
+          <CardDescription>{config.meta.subtitle}</CardDescription>
+        </CardHeader>
       <CardContent className="space-y-4 my-4">
         <GenericForm id={id} feature={feature} actionType={"update"} />
       </CardContent>
-      <CardFooter>
+      <CardFooter className="flex justify-end">
         <FormActions formId={formId} />
       </CardFooter>
     </Card>

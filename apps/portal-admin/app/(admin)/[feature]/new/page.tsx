@@ -9,7 +9,6 @@ import { FormActions } from "@lapsi/ui/blocks/crud/generic-create-form";
 import { BreadcrumbSection } from "@lapsi/ui/blocks/navigation/breadcrumb-section";
 import {
   Card,
-  CardAction,
   CardContent,
   CardDescription,
   CardFooter,
@@ -39,14 +38,11 @@ export default function Page({
         <CardHeader>
           <CardTitle>{config.meta.title} </CardTitle>
           <CardDescription>{config.meta.subtitle}</CardDescription>
-          <CardAction>
-            <FormActions formId={formId} />
-          </CardAction>
         </CardHeader>
         <CardContent className="space-y-4 my-4">
           <GenericForm id={0} feature={feature} actionType={"create"} />
         </CardContent>
-        <CardFooter>
+        <CardFooter className="flex justify-end">
           <FormActions formId={formId} />
         </CardFooter>
       </Card>
