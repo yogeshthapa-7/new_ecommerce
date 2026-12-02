@@ -38,13 +38,13 @@ const data = {
   },
   teams: [
     {
-      name: "Kalankash",
-      logo: Command,
+      name: "Abhiyan",
+      logo: "/admin_logo.png",
       plan: "Admin",
     },
     {
-      name: "Kalankash Shoe Store",
-      logo: Command,
+      name: "Abhiyan",
+      logo: "/admin_logo.png",
       plan: "Vendor",
     },
   ],

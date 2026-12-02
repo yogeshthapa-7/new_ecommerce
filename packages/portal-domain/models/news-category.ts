@@ -23,7 +23,7 @@ export const NewsCategoryFields = z.object({
     type: "foreignKey",
     table: "NewsCategory",
     label: "Parent Category",
-    endpoint: "news-category",
+    endpoint: "NewsCategory",
     searchKey: "name",
     displayKey: "name",
     valueKey: "id",
@@ -50,6 +50,7 @@ export const DefaultNewsCategory: NewsCategoryDto = {
   description: "",
   descriptionLocalized: "",
   icon: "",
+  parentCategoryId: null,
   ...DefaultMetadata,
 };
 

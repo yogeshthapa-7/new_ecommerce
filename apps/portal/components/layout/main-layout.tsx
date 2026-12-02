@@ -17,9 +17,9 @@ export function MainLayout({ children }: MainLayoutProps) {
 
       {/* Main content wrapper */}
       <div className="container mx-auto px-2 sm:px-4 py-6">
-        <div className="flex gap-6">
+        <div className="flex items-start gap-6">
           {/* Sidebar */}
-          <aside className="w-80 hidden lg:block">
+          <aside className="w-80 hidden lg:block sticky top-24 self-start max-h-[calc(100vh-7rem)] overflow-y-auto custom-scrollbar">
             <Sidebar />
           </aside>
 

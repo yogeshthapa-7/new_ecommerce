@@ -128,6 +128,7 @@ export default function CategoryPage({
   }
 
   const newsCount = categoryNews.length;
+  const [leadStory, ...restNews] = categoryNews;
 
   // Get other categories for navigation
   const otherCategories = categories.filter((cat) => cat.slug !== slug);
@@ -161,60 +162,68 @@ export default function CategoryPage({
           </span>
         </div>
 
-        {/* Grid layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-[65%_35%] gap-8">
-          {/* Main Column */}
-          <div>
-            {categoryNews.length > 0 ? (
-              <div className="space-y-6">
-                {categoryNews.map((news: NewsPublicDto) => (
-                  <StandardNewsCard
-                    key={news.slug}
-                    news={news}
-                    variant="horizontal"
-                    // showCategory={false}
-                  />
-                ))}
-              </div>
-            ) : (
-              <div className="text-center py-12">
-                <div className="text-6xl mb-4">{category.icon}</div>
-                <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-100 mb-2">
-                  कुनै समाचार फेला परेन
-                </h3>
-                <p className="text-gray-600 dark:text-gray-400">
-                  यस श्रेणीमा हाल कुनै समाचार उपलब्ध छैन।
-                </p>
-              </div>
-            )}
-          </div>
+        {categoryNews.length > 0 ? (
+          <div className="grid grid-cols-1 lg:grid-cols-[65%_35%] gap-8">
+            {/* Main Column */}
+            <div className="space-y-8">
+              {/* Lead story */}
+              {leadStory && (
+                <StandardNewsCard news={leadStory} variant="vertical" />
+              )}
 
-          {/* Sidebar */}
-          <div className="lg:mr-[31px]">
-            <Card>
-              <CardHeader>
-                <CardTitle className="text-lg">लोकप्रिय समाचारहरू</CardTitle>
-              </CardHeader>
-              <CardContent className="space-y-4">
-                {categoryNews
-                  .slice(0, 5)
-                  .map((news: NewsPublicDto, index: number) => (
-                    <div key={news.slug}>
-                      <CompactNewsCard
-                        news={news as any}
-                        showImage={false}
-                        showMeta={true}
-                        className="border-0 p-0"
-                      />
-                      {index < categoryNews.slice(0, 5).length - 1 && (
-                        <Separator className="mt-4" />
-                      )}
-                    </div>
+              {/* Article grid */}
+              {restNews.length > 0 && (
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                  {restNews.map((news: NewsPublicDto) => (
+                    <StandardNewsCard
+                      key={news.slug}
+                      news={news}
+                      variant="vertical"
+                    />
                   ))}
-              </CardContent>
-            </Card>
+                </div>
+              )}
+            </div>
+
+            {/* Sidebar */}
+            <div className="lg:mr-[31px]">
+              <div className="lg:sticky lg:top-4 space-y-6">
+                <Card>
+                  <CardHeader>
+                    <CardTitle className="text-lg">लोकप्रिय समाचारहरू</CardTitle>
+                  </CardHeader>
+                  <CardContent className="space-y-4">
+                    {categoryNews
+                      .slice(0, 5)
+                      .map((news: NewsPublicDto, index: number) => (
+                        <div key={news.slug}>
+                          <CompactNewsCard
+                            news={news as any}
+                            showImage={false}
+                            showMeta={true}
+                            className="border-0 p-0"
+                          />
+                          {index < categoryNews.slice(0, 5).length - 1 && (
+                            <Separator className="mt-4" />
+                          )}
+                        </div>
+                      ))}
+                  </CardContent>
+                </Card>
+              </div>
+            </div>
           </div>
-        </div>
+        ) : (
+          <div className="text-center py-12">
+            <div className="text-6xl mb-4">{category.icon}</div>
+            <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-100 mb-2">
+              कुनै समाचार फेला परेन
+            </h3>
+            <p className="text-gray-600 dark:text-gray-400">
+              यस श्रेणीमा हाल कुनै समाचार उपलब्ध छैन।
+            </p>
+          </div>
+        )}
       </div>
     </div>
   );

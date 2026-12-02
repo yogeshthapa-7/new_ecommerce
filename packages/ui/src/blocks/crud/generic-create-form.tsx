@@ -114,6 +114,48 @@ export function GenericCreateForm({
     reValidateMode: "onChange", // Re-validate on change after first validation
   });
 
+  const slugify = useCallback((value: string) => {
+    return value
+      .toLowerCase()
+      .trim()
+      .replace(/[^a-z0-9\s-]/g, "")
+      .replace(/\s+/g, "-")
+      .replace(/-+/g, "-")
+      .replace(/^-|-$/g, "");
+  }, []);
+
+  const lastAutoSlug = React.useRef<string>("");
+
+  useEffect(() => {
+    const values = form.getValues() as AnyType;
+    if (!("title" in values) || !("slug" in values)) return;
+    lastAutoSlug.current = slugify(String(values.title ?? ""));
+
+    const subscription = form.watch((value, { name }) => {
+      if (name !== "title" && name !== "slug") return;
+      const title = String((value as AnyType)?.title ?? "");
+      const slug = String((value as AnyType)?.slug ?? "");
+      const nextAuto = slugify(title);
+
+      if (name === "slug") {
+        // if user manually changed slug away from auto, stop auto-updating
+        if (slug !== nextAuto) return;
+        lastAutoSlug.current = slug;
+        return;
+      }
+
+      const currentSlug = String(form.getValues("slug" as AnyType) ?? "");
+      if (!currentSlug || currentSlug === lastAutoSlug.current) {
+        form.setValue("slug" as AnyType, nextAuto as AnyType, {
+          shouldDirty: true,
+          shouldValidate: true,
+        });
+        lastAutoSlug.current = nextAuto;
+      }
+    });
+    return () => subscription.unsubscribe();
+  }, [form, slugify]);
+
   const process = useUpsert<typeof schema>(
     {
       form: form,

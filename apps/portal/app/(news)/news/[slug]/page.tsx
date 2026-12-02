@@ -33,15 +33,8 @@ export default function NewsDetailPage({
   const shrunk = useRef(false);
 
   useEffect(() => {
-    const article = document.getElementById("article");
-
-    if (!article) return;
-
     const handleScroll = () => {
-      const scrollTop = article.scrollTop;
-      console.log("js shrink", shrunk.current);
-      // console.log(`shrink?  ${shrunk.current} ${scrollTop}`);
-
+      const scrollTop = window.scrollY;
       const shrinkClasses = "text-2xl md:text-3xl";
       const expandClasses = "text-4xl md:text-5xl";
       if (scrollTop > 50) {
@@ -60,11 +53,8 @@ export default function NewsDetailPage({
           .forEach((item) =>
             document.querySelector("#article #header h1")?.classList.add(item)
           );
-
-        article.scrollBy({ top: 50, behavior: "smooth" });
       } else {
         if (!shrunk.current) return;
-        article.scrollBy({ top: -50, behavior: "smooth" });
 
         shrinkClasses
           .split(" ")
@@ -79,15 +69,13 @@ export default function NewsDetailPage({
             document.querySelector("#article #header h1")?.classList.add(item)
           );
         shrunk.current = false;
-
-        // setIsShrunk(false);
       }
     };
 
-    article.addEventListener("scroll", handleScroll);
+    window.addEventListener("scroll", handleScroll, { passive: true });
 
     return () => {
-      article.removeEventListener("scroll", handleScroll);
+      window.removeEventListener("scroll", handleScroll);
     };
   }, []);
 
@@ -141,10 +129,7 @@ export default function NewsDetailPage({
         </Button>
       </Link>
 
-      <article
-        id="article"
-        className="space-y-6 overflow-y-auto h-[93vh] box-border"
-      >
+      <article id="article" className="space-y-6 box-border">
         {/* Header */}
         <div className="flex items-center gap-2">
           {currentNews.isBreaking && (

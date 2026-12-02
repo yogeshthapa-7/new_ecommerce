@@ -61,14 +61,6 @@ export function CompactNewsCard({
             {news.titleLocalized || news.title}
           </h4>
         </Link>
-        <span className="text-[13px] text-gray-500">
-          .{" "}
-          {news.publishedAt && (
-            <time dateTime={new Date(news.publishedAt!)?.toISOString()}>
-              {news.publishedAt ? formatTimeAgo(news.publishedAt) : ""}
-            </time>
-          )}
-        </span>
         {showMeta && (
           <div className="flex items-center gap-1 text-xs text-gray-500 dark:text-gray-400">
             <User className="h-3 w-3" />

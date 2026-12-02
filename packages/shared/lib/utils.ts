@@ -9,6 +9,10 @@ export const formatTimeAgo = (date: Date | string) => {
   date = typeof date === "string" ? new Date(date) : date;
   const now = new Date();
   const diffMs = now.getTime() - date.getTime();
+
+  // Future or invalid dates (clock/timezone skew) -> "just now"
+  if (!Number.isFinite(diffMs) || diffMs < 60000) return "भर्खरै";
+
   const diffMins = Math.floor(diffMs / 60000);
   const diffHours = Math.floor(diffMins / 60);
   const diffDays = Math.floor(diffHours / 24);

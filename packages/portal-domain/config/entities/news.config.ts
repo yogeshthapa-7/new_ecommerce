@@ -8,6 +8,7 @@ import {
   NewsDto,
   UpdateNewsDto,
 } from "../../models/news";
+import { NewsUpdatedAtCell } from "./news-updated-at-cell";
 
 // News table columns
 export const newsColumns: ExtendedColumnDef<ListNewsDto>[] = [
@@ -59,13 +60,14 @@ export const newsColumns: ExtendedColumnDef<ListNewsDto>[] = [
     enableHiding: true,
   },
   {
-    id: "publishedAt",
-    accessorKey: "publishedAt",
+    id: "updatedAt",
+    accessorKey: "updatedAt",
     title: "Published At",
     type: "date",
     enableColumnFilter: false,
     enableSorting: true,
     enableHiding: true,
+    cell: NewsUpdatedAtCell,
   },
   {
     id: "recordStatus",
