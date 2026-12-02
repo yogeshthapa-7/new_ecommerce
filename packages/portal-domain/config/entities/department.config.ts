@@ -71,7 +71,7 @@ export const departmentColumns: ExtendedColumnDef<ListDepartmentDto>[] = [
 // Department entity configurations
 export const departmentConfig = {
   admin: {
-    entityName: "Department",
+    entityName: "department",
     apiName: "Department",
     meta: {
       title: "Departments",

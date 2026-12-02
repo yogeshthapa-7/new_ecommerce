@@ -11,6 +11,23 @@ export const CentreFields = z.object({
   centreCode: z.string().min(1).max(50).meta({ label: "Centre Code" }),
   centreName: z.string().min(1).max(300).meta({ label: "Centre Name" }),
   order: z.coerce.number().int().min(0).meta({ label: "Order" }),
+  slug: z.string().meta({ label: "Slug" }),
+  slugLocalized: z.string().meta({ label: "Slug (Localized)" }),
+  missionStatement: z.string().meta({ label: "Mission Statement" }),
+  missionStatementLocalized: z
+    .string()
+    .meta({ label: "Mission Statement (Localized)" }),
+  visionStatement: z.string().meta({ label: "Vision Statement" }),
+  visionStatementLocalized: z
+    .string()
+    .meta({ label: "Vision Statement (Localized)" }),
+  coreObjectives: z.string().meta({ label: "Core Objectives" }),
+  coreObjectivesLocalized: z
+    .string()
+    .meta({ label: "Core Objectives (Localized)" }),
+  coreValues: z.string().meta({ label: "Core Values" }),
+  coreValuesLocalized: z.string().meta({ label: "Core Values (Localized)" }),
+  socialMediaLinks: z.string().meta({ label: "Social Media Links" }),
 });
 
 //Export Zod objects for validations and parsings
@@ -29,5 +46,16 @@ export const DefaultCentre: CentreDto = {
   centreCode: "",
   centreName: "",
   order: 0,
+  slug: "",
+  slugLocalized: "",
+  missionStatement: "",
+  missionStatementLocalized: "",
+  visionStatement: "",
+  visionStatementLocalized: "",
+  coreObjectives: "",
+  coreObjectivesLocalized: "",
+  coreValues: "",
+  coreValuesLocalized: "",
+  socialMediaLinks: "",
   ...DefaultMetadata,
 };

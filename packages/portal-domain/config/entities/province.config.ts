@@ -53,7 +53,7 @@ export const provinceColumns: ExtendedColumnDef<ListProvinceDto>[] = [
 // Province entity configurations
 export const provinceConfig = {
   admin: {
-    entityName: "Province",
+    entityName: "province",
     apiName: "Province",
     meta: {
       title: "Provinces",

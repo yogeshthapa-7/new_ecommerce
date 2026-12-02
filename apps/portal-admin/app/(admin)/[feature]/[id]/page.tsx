@@ -122,7 +122,7 @@ const getDefaultDetailActions = <T extends DetailDto>(
       <ApproveDialog
         key={"approve"}
         featureDisplayName={config.meta.titleSecondary}
-        featureName={config.entityName}
+        featureName={config.apiName}
         itemUpdateKey={item.updateKey}
         itemName={itemDisplayName}
       ></ApproveDialog>
@@ -131,7 +131,7 @@ const getDefaultDetailActions = <T extends DetailDto>(
       <RejectDialog
         key={"reject"}
         featureDisplayName={config.meta.titleSecondary}
-        featureName={config.entityName}
+        featureName={config.apiName}
         itemUpdateKey={item.updateKey}
         itemName={itemDisplayName}
       >
@@ -165,7 +165,7 @@ const getDefaultDetailActions = <T extends DetailDto>(
             <DeleteDialog
               key={"delete"}
               featureDisplayName={config.meta.titleSecondary}
-              featureName={config.entityName}
+              featureName={config.apiName}
               itemUpdateKey={item.updateKey}
               itemName={itemDisplayName}
             >

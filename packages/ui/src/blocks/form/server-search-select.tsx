@@ -169,16 +169,18 @@ export function ServerSearchSelect({
   // Get API service hooks
   const { useSearch, useGetItem } = apiService(endpoint);
 
-  const filterData: FilterParams[] = [{key:"recordStatus",value:"1"},{key:"",value:"searchParam"}]
-  const { data: initialApiData,
+  const filterData: FilterParams[] = [{ key: "recordStatus", value: "1" }];
+  const {
+    data: initialApiData,
     isLoading: isLoadingInitial,
-    error: initialError, } = useSearch(
+    error: initialError,
+  } = useSearch(
     debouncedSearchTerm,
     {
       page: 1,
       pageSize: 10,
-      filterData:JSON.stringify(filterData)
-    },
+      filterData: JSON.stringify(filterData),
+    }
   );
 
   // Fetch selected item details for edit scenarios
@@ -218,8 +220,8 @@ export function ServerSearchSelect({
     debouncedSearchTerm,
     {
       page: 1,
-      limit: 50,
-      searchKey,
+      pageSize: 50,
+      filterData: JSON.stringify(filterData),
     },
     {
       enabled: shouldSearch && enableSearch,
@@ -545,14 +547,14 @@ function AdvancedSearchDialog({
   const debouncedSearchTerm = useDebounce(searchTerm, 300);
 
   const { useSearch } = apiService(endpoint);
-  const filterData: FilterParams[] = [{key:"RecordStatus",value:"1"},{key:"",value:"searchParam"}]
+  const filterData: FilterParams[] = [{ key: "recordStatus", value: "1" }];
   const { data, isLoading } = useSearch(
     debouncedSearchTerm,
     {
       ...filters,
       page: 1,
       pageSize: 10,
-      filterData:JSON.stringify(filterData)
+      filterData: JSON.stringify(filterData),
     },
     { enabled: open && debouncedSearchTerm.length >= 2 }
   );

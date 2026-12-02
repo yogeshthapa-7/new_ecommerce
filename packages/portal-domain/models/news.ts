@@ -47,15 +47,19 @@ export const NewsFields = z.object({
     .string()
     .optional()
     .meta({ label: "Featured Image Alt Text" }),
-  newsCategoryId: z.coerce.number().int().meta({
-    type: "foreignKey",
-    table: "NewsCategory",
-    label: "Category",
-    endpoint: "news-category",
-    searchKey: "name",
-    displayKey: "name",
-    valueKey: "id",
-  }),
+  newsCategoryId: z.coerce
+    .number()
+    .int()
+    .min(1, "Please select a category")
+    .meta({
+      type: "foreignKey",
+      table: "NewsCategory",
+      label: "Category",
+      endpoint: "NewsCategory",
+      searchKey: "name",
+      displayKey: "name",
+      valueKey: "id",
+    }),
   tags: z.string().optional().meta({ label: "Tags" }),
   isBreaking: z
     .boolean()

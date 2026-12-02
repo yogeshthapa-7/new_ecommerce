@@ -53,7 +53,7 @@ export const municipalityColumns: ExtendedColumnDef<ListMunicipalityDto>[] = [
 // Municipality entity configurations
 export const municipalityConfig = {
   admin: {
-    entityName: "Municipality",
+    entityName: "municipality",
     apiName: "Municipality",
     meta: {
       title: "Municipalities",

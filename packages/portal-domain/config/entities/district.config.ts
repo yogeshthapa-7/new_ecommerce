@@ -53,7 +53,7 @@ export const districtColumns: ExtendedColumnDef<ListDistrictDto>[] = [
 // District entity configurations
 export const districtConfig = {
   admin: {
-    entityName: "District",
+    entityName: "district",
     apiName: "District",
     meta: {
       title: "Districts",

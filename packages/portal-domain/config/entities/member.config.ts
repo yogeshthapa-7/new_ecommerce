@@ -52,7 +52,7 @@ export const memberColumns: ExtendedColumnDef<ListMemberDto>[] = [
 // Member entity configurations
 export const memberConfig = {
   admin: {
-    entityName: "Member",
+    entityName: "member",
     apiName: "Member",
     meta: {
       title: "Members",
