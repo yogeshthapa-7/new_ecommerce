@@ -62,7 +62,7 @@ export const advertisementColumns: ExtendedColumnDef<AdvertisementListDto>[] = [
 export const advertisementConfig = {
   admin: {
     entityName: "Advertisement",
-    apiName: "advertisement",
+    apiName: "Advertisement",
     meta: {
       title: "Advertisements",
       titleSecondary: "Advertisement",
@@ -102,7 +102,7 @@ export const advertisementConfig = {
 
   vendor: {
     entityName: "Advertisement",
-    apiName: "advertisement",
+    apiName: "Advertisement",
     schemas: {
       list: AdvertisementDto,
       create: CreateAdvertisementDto,

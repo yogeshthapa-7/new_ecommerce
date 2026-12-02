@@ -5,7 +5,10 @@ import {
   SidebarInset,
   SidebarProvider,
 } from "@lapsi/ui/blocks/layouts/sidebar";
+import { useAuth } from "@lapsi/shared/stores/use-auth-store";
 import { BookOpen, Bot, Settings2, SquareTerminal } from "lucide-react";
+import { useRouter } from "next/navigation";
+import { useEffect } from "react";
 
 const menu: MenuProps[] = [
   {
@@ -123,6 +126,19 @@ const menu: MenuProps[] = [
 export default function Layout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
+  const router = useRouter();
+  const { isAuthenticated } = useAuth();
+
+  useEffect(() => {
+    if (!isAuthenticated) {
+      router.replace("/auth/login2");
+    }
+  }, [isAuthenticated, router]);
+
+  if (!isAuthenticated) {
+    return null;
+  }
+
   return (
     <SidebarProvider
       style={

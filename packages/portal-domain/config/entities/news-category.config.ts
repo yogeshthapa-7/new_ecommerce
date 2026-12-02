@@ -53,7 +53,7 @@ export const newsCategoryColumns: ExtendedColumnDef<ListNewsCategoryDto>[] = [
 export const newsCategoryConfig = {
   admin: {
     entityName: "news-category",
-    apiName: "news-category",
+    apiName: "NewsCategory",
     meta: {
       title: "News Categories",
       titleSecondary: "News Category",

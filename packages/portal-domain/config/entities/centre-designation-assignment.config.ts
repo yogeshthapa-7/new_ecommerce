@@ -62,7 +62,7 @@ export const centreDesignationAssignmentColumns: ExtendedColumnDef<ListCentreDes
 export const centreDesignationAssignmentConfig = {
   admin: {
     entityName: "centre-designation-assignment",
-    apiName: "centre-designation-assignment",
+    apiName: "CentreDesignationAssignment",
     meta: {
       title: "Centre Designation Assignments",
       titleSecondary: "Centre Designation Assignment",

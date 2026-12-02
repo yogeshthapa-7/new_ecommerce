@@ -5497,7 +5497,7 @@
         }
       }
     },
-    "/api/v1/news-category/GetAll": {
+    "/api/v1/NewsCategory/GetAll": {
       "get": {
         "tags": ["NewsCategory"],
         "responses": {
@@ -5518,7 +5518,7 @@
         "deprecated": true
       }
     },
-    "/api/v1/news-category": {
+    "/api/v1/NewsCategory": {
       "get": {
         "tags": ["NewsCategory"],
         "parameters": [
@@ -5618,7 +5618,7 @@
         }
       }
     },
-    "/api/v1/news-category/{id}": {
+    "/api/v1/NewsCategory/{id}": {
       "get": {
         "tags": ["NewsCategory"],
         "parameters": [
@@ -5646,7 +5646,7 @@
         }
       }
     },
-    "/api/v1/news-category/{key}": {
+    "/api/v1/NewsCategory/{key}": {
       "put": {
         "tags": ["NewsCategory"],
         "parameters": [
@@ -5710,7 +5710,7 @@
         }
       }
     },
-    "/api/v1/news-category/verify/{key}": {
+    "/api/v1/NewsCategory/verify/{key}": {
       "patch": {
         "tags": ["NewsCategory"],
         "parameters": [
@@ -5730,7 +5730,7 @@
         }
       }
     },
-    "/api/v1/news-category/reject/{key}/{remarks}": {
+    "/api/v1/NewsCategory/reject/{key}/{remarks}": {
       "post": {
         "tags": ["NewsCategory"],
         "parameters": [

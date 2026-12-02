@@ -72,7 +72,7 @@ export const bannerColumns: ExtendedColumnDef<BannerListDto>[] = [
 export const bannerConfig = {
   admin: {
     entityName: "Banner",
-    apiName: "banner",
+    apiName: "Banner",
     meta: {
       title: "Banners",
       titleSecondary: "Banner",
@@ -111,7 +111,7 @@ export const bannerConfig = {
 
   vendor: {
     entityName: "Banner",
-    apiName: "banner",
+    apiName: "Banner",
     schemas: {
       list: BannerDto,
       create: CreateBannerDto,

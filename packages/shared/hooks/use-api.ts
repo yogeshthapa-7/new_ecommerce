@@ -411,7 +411,7 @@ export const ParseServer400Error = <T extends FieldValues>(
 export const GetFirstErrorMessage = (
   response: ValidationErrorResponse
 ): string | undefined => {
-  return Object.values(response.errors)[0]?.[0];
+  return Object.values(response?.errors ?? {})[0]?.[0];
 };
 
 const HandleServerValidation = <T extends FieldValues>(

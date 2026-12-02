@@ -63,7 +63,7 @@ export const photoGalleryColumns: ExtendedColumnDef<ListPhotoGalleryDto>[] = [
 export const photoGalleryConfig = {
   admin: {
     entityName: "photo-gallery",
-    apiName: "photo-gallery",
+    apiName: "PhotoGallery",
     meta: {
       title: "Photo Galleries",
       titleSecondary: "Photo Gallery",

@@ -64,7 +64,7 @@ export const organizationProfileColumns: ExtendedColumnDef<ListOrganizationProfi
 export const organizationProfileConfig = {
   admin: {
     entityName: "organization-profile",
-    apiName: "organization-profile",
+    apiName: "OrganizationProfile",
     meta: {
       title: "Organization Profiles",
       titleSecondary: "Organization Profile",
